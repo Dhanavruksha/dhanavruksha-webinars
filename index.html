@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3 free webinars on financial literacy | Dhanavruksha</title>
+<meta name="description" content="3 free online webinars on financial literacy by Dhanavruksha, on 2, 9 and 10 January 2027. Register for one or all three.">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:title" content="3 free webinars on financial literacy | Dhanavruksha">
+<meta property="og:description" content="The Inflation Challenge (2 Jan), YOLO: You Only Live Once (9 Jan), Protect. Invest. Retire. (10 Jan). Register now.">
+<meta property="og:image" content="https://dhanavruksha.github.io/Dhanavruksha/profile-photo.jpeg">
+<link rel="icon" type="image/png" href="images/icon.png">
+<link rel="apple-touch-icon" href="images/icon.png">
+<link rel="preload" href="fonts/lato-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add('js')</script>
+<style>
+@font-face { font-family: Lato; font-weight: 400; font-display: swap; src: url(fonts/lato-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: Lato; font-weight: 700; font-display: swap; src: url(fonts/lato-latin-700-normal.woff2) format("woff2"); }
+@font-face { font-family: "Playfair Display"; font-weight: 400 900; font-display: swap; src: url(fonts/playfair-display-latin-wght-normal.woff2) format("woff2"); }
+
+:root {
+  --gold: #e6c15c;
+  --gold-bright: #f0d27c;
+  --gold-line: rgba(230, 193, 92, .28);
+  --text: #e4dcd2;
+  --muted: #b3a99d;
+  --card: #0b0a08;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; color-scheme: dark; }
+body {
+  min-height: 100vh;
+  padding: 40px 16px 32px;
+  background: #1a1a1a linear-gradient(135deg, #000 0%, #1a1a1a 50%, #3d3d3d 100%);
+  color: var(--text);
+  font: 400 16px/1.5 Lato, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+::selection { background: var(--gold); color: #000; }
+a { color: var(--gold); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid #fff; outline-offset: 3px; border-radius: 8px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Page heading */
+header { max-width: 780px; margin: 0 auto 40px; text-align: center; }
+.logo { display: block; width: 132px; height: auto; margin: 0 auto 24px; }
+h1 {
+  color: #fff;
+  font: 500 clamp(30px, 5.2vw, 46px)/1.15 "Playfair Display", Georgia, serif;
+  font-variant-numeric: lining-nums;
+  text-wrap: balance;
+}
+header p { margin-top: 16px; font-size: 18px; text-wrap: balance; }
+
+/* Cards. Each card lines its rows up with its neighbours on wide screens. */
+.cards { display: grid; gap: 32px; max-width: 520px; margin: 0 auto; }
+.card {
+  display: grid;
+  grid-template-rows: repeat(6, auto);
+  grid-row: span 6;
+  isolation: isolate;
+  min-width: 0;
+}
+/* The card surface. It stops above the details row until details are open. */
+.card::before {
+  content: "";
+  grid-area: 1 / 1 / -2 / 2;
+  z-index: -1;
+  background: var(--card);
+  border: 1px solid var(--gold-line);
+  border-radius: 20px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .45);
+}
+.card.open::before, html:not(.js) .card::before { grid-row-end: -1; }
+.card > * { grid-column: 1; min-width: 0; margin-inline: 24px; }
+
+.poster { grid-row: 1; margin: 1px !important; display: flex; border-radius: 19px 19px 0 0; overflow: hidden; }
+.poster img { display: block; width: 100%; height: auto; }
+
+.title { grid-row: 2; padding-top: 24px; }
+h2 { color: #fff; font-size: 24px; line-height: 1.25; font-weight: 700; text-wrap: balance; }
+.title p { margin-top: 4px; color: var(--gold); font-size: 17px; line-height: 1.4; text-wrap: balance; }
+
+.facts { grid-row: 3; list-style: none; padding-top: 16px; }
+.facts li { display: flex; gap: 12px; padding: 4px 0; }
+.facts svg { flex: none; width: 20px; height: 20px; margin-top: 2px; fill: var(--gold); }
+.facts strong { color: #fff; }
+
+.points { grid-row: 4; padding-top: 16px; }
+h3 { color: #fff; font-size: 16px; font-weight: 700; }
+.points ul { margin-top: 8px; padding-left: 18px; }
+.points li { padding: 4px 0 4px 4px; text-wrap: pretty; }
+.points li::marker { color: var(--gold); }
+
+.actions { grid-row: 5; display: grid; gap: 12px; padding: 24px 0; }
+.btn {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 48px; padding: 10px 16px;
+  border: 1px solid var(--gold-line); border-radius: 12px;
+  background: rgba(230, 193, 92, .08); color: var(--gold);
+  font-family: inherit; font-size: 16px; font-weight: 700; line-height: 1.3;
+  text-align: center; text-decoration: none; cursor: pointer;
+  transition: background-color .3s var(--ease), border-color .3s var(--ease), transform .3s var(--ease);
+}
+.btn:hover { background: rgba(230, 193, 92, .18); border-color: rgba(230, 193, 92, .55); }
+.btn:active { transform: scale(.98); }
+.btn.primary { background: var(--gold); border-color: var(--gold); color: #17130a; }
+.btn.primary:hover { background: var(--gold-bright); border-color: var(--gold-bright); }
+.btn svg { width: 18px; height: 18px; fill: currentColor; transition: transform .4s var(--ease); }
+.toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
+html:not(.js) .toggle { display: none; }
+.ended { padding: 12px 16px; text-align: center; color: var(--muted); border: 1px dashed var(--gold-line); border-radius: 12px; }
+
+.details { grid-row: 6; padding-bottom: 24px; }
+.details p { text-wrap: pretty; }
+.details p + p { margin-top: 12px; }
+.details .risk { color: var(--muted); font-size: 14px; }
+.card.open .details { animation: reveal .5s var(--ease); }
+@keyframes reveal { from { opacity: 0; transform: translateY(-8px); } }
+
+footer { max-width: 680px; margin: 48px auto 0; text-align: center; font-size: 14px; color: #c9c0b6; }
+footer p { text-wrap: pretty; }
+footer a { display: inline-block; padding: 12px 8px; margin-bottom: 8px; font-size: 16px; }
+
+@media (min-width: 960px) {
+  body { padding: 48px 32px 40px; }
+  .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 24px; max-width: 1240px; }
+  @supports (grid-template-rows: subgrid) {
+    .card { grid-template-rows: subgrid; }
+  }
+}
+@media (min-width: 960px) and (max-width: 1120px) {
+  .cards { column-gap: 16px; }
+  .card > * { margin-inline: 16px; }
+}
+@media (max-width: 360px) {
+  .card > * { margin-inline: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+@media print {
+  body { background: #fff; }
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-date" viewBox="0 0 256 256"><path d="M208,32H184V24a8,8,0,0,0-16,0v8H88V24a8,8,0,0,0-16,0v8H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM72,48v8a8,8,0,0,0,16,0V48h80v8a8,8,0,0,0,16,0V48h24V80H48V48ZM208,208H48V96H208V208Z"/></symbol>
+  <symbol id="i-time" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm64-88a8,8,0,0,1-8,8H128a8,8,0,0,1-8-8V72a8,8,0,0,1,16,0v48h48A8,8,0,0,1,192,128Z"/></symbol>
+  <symbol id="i-online" viewBox="0 0 256 256"><path d="M208,40H48A24,24,0,0,0,24,64V176a24,24,0,0,0,24,24H208a24,24,0,0,0,24-24V64A24,24,0,0,0,208,40Zm8,136a8,8,0,0,1-8,8H48a8,8,0,0,1-8-8V64a8,8,0,0,1,8-8H208a8,8,0,0,1,8,8Zm-48,48a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,224Z"/></symbol>
+  <symbol id="i-speaker" viewBox="0 0 256 256"><path d="M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z"/></symbol>
+  <symbol id="i-age" viewBox="0 0 256 256"><path d="M117.25,157.92a60,60,0,1,0-66.5,0A95.83,95.83,0,0,0,3.53,195.63a8,8,0,1,0,13.4,8.74,80,80,0,0,1,134.14,0,8,8,0,0,0,13.4-8.74A95.83,95.83,0,0,0,117.25,157.92ZM40,108a44,44,0,1,1,44,44A44.05,44.05,0,0,1,40,108Zm210.14,98.7a8,8,0,0,1-11.07-2.33A79.83,79.83,0,0,0,172,168a8,8,0,0,1,0-16,44,44,0,1,0-16.34-84.87,8,8,0,1,1-5.94-14.85,60,60,0,0,1,55.53,105.64,95.83,95.83,0,0,1,47.22,37.71A8,8,0,0,1,250.14,206.7Z"/></symbol>
+  <symbol id="i-caret" viewBox="0 0 256 256"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></symbol>
+</svg>
+
+<header>
+  <img class="logo" src="images/logo.webp" width="480" height="397" alt="Dhanavruksha Financial Services">
+  <h1>3 free webinars on financial literacy</h1>
+  <p>Online in January 2027 with V Krishna Dassan. Register for one or all three.</p>
+</header>
+
+<main class="cards">
+
+  <!-- WEBINAR 1. data-ends is when the Register button switches off. -->
+  <article class="card" data-ends="2027-01-02T20:00:00+05:30" aria-labelledby="t1">
+    <div class="poster">
+      <img src="images/inflation-challenge.webp" width="1080" height="1058" alt="Poster for The Inflation Challenge webinar, 2 January 2027, 7 pm to 8 pm">
+    </div>
+    <div class="title">
+      <h2 id="t1">The Inflation Challenge</h2>
+      <p>Is your retirement corpus enough?</p>
+    </div>
+    <ul class="facts">
+      <li><svg aria-hidden="true"><use href="#i-date"/></svg><span><span class="sr">Date: </span><strong>Saturday, 2 January 2027</strong></span></li>
+      <li><svg aria-hidden="true"><use href="#i-time"/></svg><span><span class="sr">Time: </span><strong>7 pm to 8 pm</strong></span></li>
+      <li><svg aria-hidden="true"><use href="#i-online"/></svg><span>Online, free</span></li>
+      <li><svg aria-hidden="true"><use href="#i-speaker"/></svg><span><span class="sr">Speaker: </span>V Krishna Dassan, Director, Dhanavruksha Financial Services</span></li>
+      <li><svg aria-hidden="true"><use href="#i-age"/></svg><span>For ages 40 to 55</span></li>
+    </ul>
+    <div class="points">
+      <h3>What we’ll answer</h3>
+      <ul>
+        <li>How does inflation affect your retirement, and how should you plan for it?</li>
+        <li>How do traditional and modern investments compare in beating inflation?</li>
+        <li>What are the common misconceptions about market-linked investments?</li>
+      </ul>
+    </div>
+    <div class="actions">
+      <a class="btn primary" href="https://forms.gle/ydu8X6qLPc2AWgDo7" target="_blank" rel="noopener">Register now<span class="sr"> for The Inflation Challenge (opens Google Forms)</span></a>
+      <button class="btn toggle" type="button" aria-expanded="false" aria-controls="d1"><span class="label">View details</span><span class="sr"> of The Inflation Challenge</span><svg aria-hidden="true"><use href="#i-caret"/></svg></button>
+    </div>
+    <div class="details" id="d1">
+      <p>A financial literacy webinar by Dhanavruksha.</p>
+      <p>Rising prices can shrink what your retirement savings will buy. Join us to learn how to plan a retirement that keeps pace with inflation.</p>
+      <p class="risk">Mutual fund investments are subject to market risks, read all scheme related documents carefully.</p>
+    </div>
+  </article>
+
+  <!-- WEBINAR 2 -->
+  <article class="card" data-ends="2027-01-09T12:00:00+05:30" aria-labelledby="t2">
+    <div class="poster">
+      <img src="images/yolo.webp" width="1080" height="1058" alt="Poster for the YOLO: You Only Live Once webinar, 9 January 2027, 11 am to 12 pm">
+    </div>
+    <div class="title">
+      <h2 id="t2">YOLO: You Only Live Once</h2>
+      <p>Turning financial goals into investment plans</p>
+    </div>
+    <ul class="facts">
+      <li><svg aria-hidden="true"><use href="#i-date"/></svg><span><span class="sr">Date: </span><strong>Saturday, 9 January 2027</strong></span></li>
+      <li><svg aria-hidden="true"><use href="#i-time"/></svg><span><span class="sr">Time: </span><strong>11 am to 12 pm</strong></span></li>
+      <li><svg aria-hidden="true"><use href="#i-online"/></svg><span>Online, no registration fee</span></li>
+      <li><svg aria-hidden="true"><use href="#i-speaker"/></svg><span><span class="sr">Speaker: </span>V Krishna Dassan, Director, Dhanavruksha Financial Services</span></li>
+    </ul>
+    <div class="points">
+      <h3>What you’ll learn</h3>
+      <ul>
+        <li>How to plan around your goals and balance lifestyle with future needs</li>
+        <li>How compounding builds wealth through SIPs and lumpsum investing</li>
+        <li>How to plan your retirement corpus</li>
+        <li>Understanding your mutual fund options and choosing what suits your goals, time horizon and risk</li>
+      </ul>
+    </div>
+    <div class="actions">
+      <a class="btn primary" href="https://docs.google.com/forms/d/e/1FAIpQLSdU6QR0TbdZkRbdxYozo8ORdtLhrjUXizCAA3nN6qPl_b8vYA/viewform?usp=dialog" target="_blank" rel="noopener">Register now<span class="sr"> for YOLO: You Only Live Once (opens Google Forms)</span></a>
+      <button class="btn toggle" type="button" aria-expanded="false" aria-controls="d2"><span class="label">View details</span><span class="sr"> of YOLO: You Only Live Once</span><svg aria-hidden="true"><use href="#i-caret"/></svg></button>
+    </div>
+    <div class="details" id="d2">
+      <p>You want to enjoy life today and still be ready for tomorrow. Join Dhanavruksha for an online webinar on planning your investments around your goals, from near-term plans to retirement.</p>
+      <p>With an interactive Q&amp;A.</p>
+      <p class="risk">Mutual fund investments are subject to market risks, read all scheme related documents carefully.</p>
+    </div>
+  </article>
+
+  <!-- WEBINAR 3 -->
+  <article class="card" data-ends="2027-01-10T11:45:00+05:30" aria-labelledby="t3">
+    <div class="poster">
+      <img src="images/protect-invest-retire.webp" width="1080" height="1058" alt="Poster for the Protect. Invest. Retire. webinar, 10 January 2027, 11:00 to 11:45 am IST">
+    </div>
+    <div class="title">
+      <h2 id="t3">Protect. Invest. Retire.</h2>
+      <p>Is your family’s financial plan ready?</p>
+    </div>
+    <ul class="facts">
+      <li><svg aria-hidden="true"><use href="#i-date"/></svg><span><span class="sr">Date: </span><strong>Sunday, 10 January 2027</strong></span></li>
+      <li><svg aria-hidden="true"><use href="#i-time"/></svg><span><span class="sr">Time: </span><strong>11:00 to 11:45 am IST</strong></span></li>
+      <li><svg aria-hidden="true"><use href="#i-online"/></svg><span>Online, no registration fee</span></li>
+      <li><svg aria-hidden="true"><use href="#i-speaker"/></svg><span><span class="sr">Speaker: </span>V Krishna Dassan, Co-founder &amp; Director, Dhanavruksha</span></li>
+    </ul>
+    <div class="points">
+      <h3>What we’ll cover</h3>
+      <ul>
+        <li>How much life and health cover your family needs</li>
+        <li>What you gain and give up when one product combines protection and investment</li>
+        <li>How hybrid mutual funds mix equity and debt, and their risks</li>
+        <li>How the National Pension System (NPS) fits into retirement</li>
+        <li>Live Q&amp;A</li>
+      </ul>
+    </div>
+    <div class="actions">
+      <a class="btn primary" href="https://forms.gle/d78jmsDd7R6avzXq8" target="_blank" rel="noopener">Register now<span class="sr"> for Protect. Invest. Retire. (opens Google Forms)</span></a>
+      <button class="btn toggle" type="button" aria-expanded="false" aria-controls="d3"><span class="label">View details</span><span class="sr"> of Protect. Invest. Retire.</span><svg aria-hidden="true"><use href="#i-caret"/></svg></button>
+    </div>
+    <div class="details" id="d3">
+      <p>A 45-minute online session on protecting your family, investing wisely and preparing for retirement.</p>
+      <p>The joining link will be sent by email.</p>
+      <p class="risk">Dhanavruksha is an AMFI-registered Mutual Fund Distributor (ARN-249064). This session is for education only and is not personal advice. Mutual fund investments are subject to market risks; read all scheme-related documents carefully.</p>
+    </div>
+  </article>
+
+</main>
+
+<footer>
+  <a href="https://dhanavruksha.github.io/Dhanavruksha/" target="_blank" rel="noopener">More about Dhanavruksha<span class="sr"> (opens in a new tab)</span></a>
+  <p>Dhanavruksha is an AMFI-registered Mutual Fund Distributor (ARN-249064). Mutual fund investments are subject to market risks; read all scheme-related documents carefully.</p>
+</footer>
+
+<script>
+document.querySelectorAll('.card').forEach(function (card) {
+  var button = card.querySelector('.toggle');
+  var details = card.querySelector('.details');
+  details.hidden = true;
+  button.addEventListener('click', function () {
+    var open = button.getAttribute('aria-expanded') !== 'true';
+    button.setAttribute('aria-expanded', open);
+    button.querySelector('.label').textContent = open ? 'Hide details' : 'View details';
+    details.hidden = !open;
+    card.classList.toggle('open', open);
+  });
+
+  // After a webinar finishes, its Register button is replaced with a short note.
+  if (Date.now() > Date.parse(card.dataset.ends)) {
+    var note = document.createElement('p');
+    note.className = 'ended';
+    note.textContent = 'This webinar has ended';
+    card.querySelector('.primary').replaceWith(note);
+  }
+});
+</script>
+</body>
+</html>
